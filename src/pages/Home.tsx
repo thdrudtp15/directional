@@ -1,10 +1,12 @@
-import { Link } from 'react-router-dom';
+import Content from '../components/layout/Content';
 
 const Home = () => {
     return (
-        <div>
-            <Link to="/post">Posts</Link>
-        </div>
+        <Content>
+            <div>
+                <h1>Home</h1>
+            </div>
+        </Content>
     );
 };
 

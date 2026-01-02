@@ -6,7 +6,7 @@ import PostDetail from './pages/PostDetail';
 import PostCreate from './pages/PostCreate';
 import PostModify from './pages/PostModify';
 import Header from './components/layout/Header';
-import Footer from './components/layout/Footer';
+// import Footer from './components/layout/Footer';
 
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 
@@ -26,7 +26,7 @@ function App() {
                     <Route path="/post/modify/:id" element={<PostModify />} />
                     <Route path="/post/:id" element={<PostDetail />} />
                 </Routes>
-                <Footer />
+                {/* <Footer /> */}
             </BrowserRouter>
         </QueryClientProvider>
     );
